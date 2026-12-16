@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" aria-label="Cobertura do checklist por referência, antes e agora">
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.g{transform-box:fill-box;transform-origin:left;animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both}@keyframes grow{from{transform:scaleX(0)}}</style>
+<rect width="900" height="450" rx="14" fill="#0b0f12" stroke="#1f2a31"/>
+<text x="32" y="44" class="m" fill="#3ddc84" font-size="14" letter-spacing="3">// BENCHMARK DE COBERTURA</text>
+<g class="m" font-size="13"><rect x="600" y="32" width="14" height="10" rx="2" fill="#2a363e"/><text x="620" y="42" fill="#9aa7b1">v1 (57 itens)</text><rect x="740" y="32" width="14" height="10" rx="2" fill="#3ddc84"/><text x="760" y="42" fill="#9aa7b1">v1.1 (70 itens)</text></g>
+<text x="32" y="110" class="m" fill="#e8eef2" font-size="15">OWASP Top 10:2025</text>
+<rect x="280" y="90" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:0.00s" x="280" y="90" width="520" height="12" rx="6" fill="#2a363e"/>
+<rect x="280" y="108" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:0.40s" x="280" y="108" width="520" height="12" rx="6" fill="#3ddc84"/>
+<text x="814" y="119" class="m" fill="#3ddc84" font-size="14" font-weight="700">100%</text><text x="814" y="101" class="m" fill="#5b6872" font-size="12">100%</text>
+<text x="32" y="174" class="m" fill="#e8eef2" font-size="15">OWASP API Top 10:2023</text>
+<rect x="280" y="154" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:0.15s" x="280" y="154" width="520" height="12" rx="6" fill="#2a363e"/>
+<rect x="280" y="172" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:0.55s" x="280" y="172" width="520" height="12" rx="6" fill="#3ddc84"/>
+<text x="814" y="183" class="m" fill="#3ddc84" font-size="14" font-weight="700">100%</text><text x="814" y="165" class="m" fill="#5b6872" font-size="12">100%</text>
+<text x="32" y="238" class="m" fill="#e8eef2" font-size="15">OWASP LLM Top 10 2025</text>
+<rect x="280" y="218" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:0.30s" x="280" y="218" width="208" height="12" rx="6" fill="#2a363e"/>
+<rect x="280" y="236" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:0.70s" x="280" y="236" width="416" height="12" rx="6" fill="#3ddc84"/>
+<text x="814" y="247" class="m" fill="#3ddc84" font-size="14" font-weight="700">80%</text><text x="814" y="229" class="m" fill="#5b6872" font-size="12">40%</text>
+<text x="32" y="302" class="m" fill="#e8eef2" font-size="15">OWASP ASVS 5.0</text>
+<rect x="280" y="282" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:0.45s" x="280" y="282" width="488" height="12" rx="6" fill="#2a363e"/>
+<rect x="280" y="300" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:0.85s" x="280" y="300" width="488" height="12" rx="6" fill="#3ddc84"/>
+<text x="814" y="311" class="m" fill="#3ddc84" font-size="14" font-weight="700">94%</text><text x="814" y="293" class="m" fill="#5b6872" font-size="12">94%</text>
+<text x="32" y="366" class="m" fill="#e8eef2" font-size="15">CWE Top 25 2025</text>
+<rect x="280" y="346" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:0.60s" x="280" y="346" width="404" height="12" rx="6" fill="#2a363e"/>
+<rect x="280" y="364" width="520" height="12" rx="6" fill="#11171b"/>
+<rect class="g" style="animation-delay:1.00s" x="280" y="364" width="520" height="12" rx="6" fill="#3ddc84"/>
+<text x="814" y="375" class="m" fill="#3ddc84" font-size="14" font-weight="700">100%</text><text x="814" y="357" class="m" fill="#5b6872" font-size="12">78%</text>
+<text x="32" y="414" class="m" fill="#9aa7b1" font-size="13">Total: 53 de 64 riscos (83%) → 61 de 64 (95%) · 39 de 39 falhas plantadas achadas · 0 falso positivo</text>
+</svg>

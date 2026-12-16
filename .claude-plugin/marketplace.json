@@ -1,0 +1,11 @@
+{
+  "name": "mr-robot-skill",
+  "owner": { "name": "Doug Siqueira" },
+  "plugins": [
+    {
+      "name": "mr-robot",
+      "source": "./",
+      "description": "Auditoria de segurança Mr Robot para qualquer repositório."
+    }
+  ]
+}

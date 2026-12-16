@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="Linha do tempo em 8 fases">
+  <style>
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .dot{animation:lit 8s infinite}
+    @keyframes lit{0%,100%{fill:#11171b;stroke:#2a363e}6%,18%{fill:#3ddc84;stroke:#3ddc84}30%{fill:#11171b;stroke:#3ddc84}}
+    .run{animation:run 8s linear infinite}
+    @keyframes run{0%{transform:translateX(0)}100%{transform:translateX(1050px)}}
+  </style>
+  <rect width="1200" height="230" rx="14" fill="#0b0f12" stroke="#1f2a31"/>
+  <line x1="75" y1="100" x2="1125" y2="100" stroke="#1f2a31" stroke-width="4"/>
+  <g class="run"><circle cx="75" cy="100" r="5" fill="#3ddc84"/><circle cx="75" cy="100" r="14" fill="#3ddc84" opacity=".18"/></g>
+  <g class="m" text-anchor="middle">
+    <g><circle class="dot" fill="#11171b" stroke="#2a363e" style="animation-delay:0s" cx="75" cy="100" r="20" stroke-width="3"/><text x="75" y="106" fill="#e8eef2" font-size="15" font-weight="700">1</text><text x="75" y="150" fill="#e8eef2" font-size="15">Planejamento</text><text x="75" y="172" fill="#5b6872" font-size="12">antes de codar</text></g>
+    <g><circle class="dot" fill="#11171b" stroke="#2a363e" style="animation-delay:1s" cx="225" cy="100" r="20" stroke-width="3"/><text x="225" y="106" fill="#e8eef2" font-size="15" font-weight="700">2</text><text x="225" y="150" fill="#e8eef2" font-size="15">Setup</text><text x="225" y="172" fill="#5b6872" font-size="12">dia 1 do repo</text></g>
+    <g><circle class="dot" fill="#11171b" stroke="#2a363e" style="animation-delay:2s" cx="375" cy="100" r="20" stroke-width="3"/><text x="375" y="106" fill="#e8eef2" font-size="15" font-weight="700">3</text><text x="375" y="150" fill="#e8eef2" font-size="15">Desenvolvimento</text><text x="375" y="172" fill="#5b6872" font-size="12">a cada feature</text></g>
+    <g><circle class="dot" fill="#11171b" stroke="#2a363e" style="animation-delay:3s" cx="525" cy="100" r="20" stroke-width="3"/><text x="525" y="106" fill="#e8eef2" font-size="15" font-weight="700">4</text><text x="525" y="150" fill="#e8eef2" font-size="15">Pull request</text><text x="525" y="172" fill="#5b6872" font-size="12">automático no CI</text></g>
+    <g><circle class="dot" fill="#11171b" stroke="#2a363e" style="animation-delay:4s" cx="675" cy="100" r="20" stroke-width="3"/><text x="675" y="106" fill="#e8eef2" font-size="15" font-weight="700">5</text><text x="675" y="150" fill="#e8eef2" font-size="15">Pré-lançamento</text><text x="675" y="172" fill="#5b6872" font-size="12">em staging</text></g>
+    <g><circle class="dot" fill="#11171b" stroke="#2a363e" style="animation-delay:5s" cx="825" cy="100" r="20" stroke-width="3"/><text x="825" y="106" fill="#e8eef2" font-size="15" font-weight="700">6</text><text x="825" y="150" fill="#e8eef2" font-size="15">Lançamento</text><text x="825" y="172" fill="#5b6872" font-size="12">primeira semana</text></g>
+    <g><circle class="dot" fill="#11171b" stroke="#2a363e" style="animation-delay:6s" cx="975" cy="100" r="20" stroke-width="3"/><text x="975" y="106" fill="#e8eef2" font-size="15" font-weight="700">7</text><text x="975" y="150" fill="#e8eef2" font-size="15">Produção</text><text x="975" y="172" fill="#5b6872" font-size="12">todo mês</text></g>
+    <g><circle class="dot" fill="#11171b" stroke="#2a363e" style="animation-delay:7s" cx="1125" cy="100" r="20" stroke-width="3"/><text x="1125" y="106" fill="#e8eef2" font-size="15" font-weight="700">8</text><text x="1125" y="150" fill="#e8eef2" font-size="15">Crescimento</text><text x="1125" y="172" fill="#5b6872" font-size="12">a cada 10x</text></g>
+    <text x="600" y="44" fill="#3ddc84" font-size="14" letter-spacing="3">// LINHA DO TEMPO</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Mr Robot: auditoria de segurança para o Claude Code">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f12"/><stop offset="1" stop-color="#05070a"/></linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b343b"/><stop offset="1" stop-color="#0d1114"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#ff3b2f" stop-opacity=".5"/><stop offset="1" stop-color="#ff3b2f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3ddc84" stop-opacity=".16"/><stop offset="1" stop-color="#3ddc84" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3ddc84" stroke-opacity=".06"/></pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".35"/></pattern>
+    <clipPath id="cmd"><rect x="110" y="300" width="516" height="44"/></clipPath>
+    <clipPath id="frame"><rect width="1200" height="440" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .eyes{animation:blink 5s infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
+    .eyeglow{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.25}50%{opacity:.7}}
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    .beam{animation:beam 4s linear infinite}
+    @keyframes beam{0%{transform:translateY(-60px)}100%{transform:translateY(480px)}}
+    .glitch{animation:glitch 3.2s steps(1) infinite}
+    @keyframes glitch{0%,88%,100%{opacity:0;transform:none}90%{opacity:1;transform:translateX(-6px)}93%{opacity:1;transform:translateX(5px)}96%{opacity:0}}
+    .caret{animation:caret 1s steps(1) infinite}
+    @keyframes caret{50%{opacity:0}}
+    .rain text{fill:#3ddc84;opacity:.0;animation:rain 5s linear infinite}
+    @keyframes rain{0%{opacity:0;transform:translateY(-20px)}10%{opacity:.35}100%{opacity:0;transform:translateY(160px)}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="440" fill="url(#bg)"/>
+    <rect width="1200" height="440" fill="url(#grid)"/>
+    <g class="rain mono" font-size="14">
+      <text x="640" y="40" style="animation-delay:0s">01</text><text x="700" y="70" style="animation-delay:1.2s">RLS</text>
+      <text x="1080" y="50" style="animation-delay:.6s">403</text><text x="1140" y="90" style="animation-delay:2.1s">0x1F</text>
+      <text x="1010" y="30" style="animation-delay:3s">IDOR</text><text x="760" y="30" style="animation-delay:3.6s">CSRF</text>
+      <text x="1150" y="200" style="animation-delay:1.8s">10</text><text x="650" y="220" style="animation-delay:2.7s">SSRF</text>
+    </g>
+    <circle cx="965" cy="240" r="210" fill="url(#halo)"/>
+    <g class="float">
+      <g transform="translate(845 70) scale(1.5)">
+        <path d="M6 190c2-38 30-58 56-62h36c26 4 54 24 56 62z" fill="url(#hood)"/>
+        <path d="M80 5C43 5 21 35 19 77c-2 34 10 57 33 70h56c23-13 35-36 33-70C139 35 117 5 80 5z" fill="url(#hood)" stroke="#3a444c" stroke-width="1.5"/>
+        <path d="M80 6C61 8 45 21 35 44" stroke="#56626c" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/>
+        <path d="M80 29c-26 0-41 24-41 55 0 28 17 48 41 52 24-4 41-24 41-52 0-31-15-55-41-55z" fill="#262e34"/>
+        <path d="M80 35c-22 0-34 22-34 50 0 26 14 42 34 45 20-3 34-19 34-45 0-28-12-50-34-50z" fill="#030405"/>
+        <ellipse cx="80" cy="132" rx="36" ry="26" fill="url(#glow)"/>
+        <g class="eyes">
+          <rect class="eyeglow" x="51" y="78" width="27" height="13" rx="6" fill="#ff3b2f"/>
+          <rect class="eyeglow" x="82" y="78" width="27" height="13" rx="6" fill="#ff3b2f"/>
+          <path d="M55 79l19 6-2 5-18-5z M105 79l-19 6 2 5 18-5z" fill="#ff3b2f"/>
+        </g>
+        <g fill="#ff3b2f" opacity=".22"><rect x="62" y="104" width="30" height="2" rx="1"/><rect x="66" y="110" width="20" height="2" rx="1"/><rect x="60" y="116" width="36" height="2" rx="1"/></g>
+        <path d="M66 142l-2 26M94 142l2 26" stroke="#8d99a3" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M36 190l9-30h70l9 30z" fill="#1a2025" stroke="#3a444c" stroke-width="1.5"/>
+        <circle cx="80" cy="175" r="3.5" fill="#ff3b2f" opacity=".85"/>
+        <g class="glitch"><rect x="14" y="62" width="34" height="4" fill="#ff3b2f"/><rect x="114" y="98" width="30" height="3" fill="#35e0ff"/><rect x="24" y="118" width="22" height="3" fill="#35e0ff"/></g>
+      </g>
+    </g>
+    <g class="mono">
+      <text x="72" y="92" fill="#3ddc84" font-size="16" letter-spacing="4">// SKILL PARA O CLAUDE CODE</text>
+      <text x="68" y="180" fill="#e8eef2" font-size="92" font-weight="700" letter-spacing="2">MR ROBOT</text>
+      <g class="glitch"><text x="74" y="180" fill="#ff3b2f" font-size="92" font-weight="700" letter-spacing="2" opacity=".6">MR ROBOT</text><text x="62" y="180" fill="#35e0ff" font-size="92" font-weight="700" letter-spacing="2" opacity=".5">MR ROBOT</text></g>
+      <text x="72" y="226" fill="#9aa7b1" font-size="22">Auditoria de segurança para qualquer repositório.</text>
+      <text x="72" y="256" fill="#9aa7b1" font-size="22">Acha o furo, explica o ataque, corrige um item por vez.</text>
+      <rect x="72" y="296" width="560" height="52" rx="10" fill="#0f1519" stroke="#1f2a31"/>
+      <text x="92" y="329" fill="#3ddc84" font-size="20">$</text>
+      <text x="116" y="329" fill="#e8eef2" font-size="20">claude "roda o Mr Robot"</text>
+      <rect x="114" y="308" width="510" height="32" fill="#0f1519" clip-path="url(#cmd)">
+        <animate attributeName="x" values="114;408;408" keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect class="caret" x="116" y="314" width="11" height="22" fill="#3ddc84"><animate attributeName="x" values="116;410;410" keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/></rect>
+      <text x="72" y="392" fill="#5b6872" font-size="15">70 itens · 8 fases · 13 módulos · OWASP · API · LLM · ASVS · CWE</text>
+      <text x="1128" y="420" text-anchor="end" fill="#3ddc84" font-size="15">doug.ia.br</text>
+    </g>
+    <rect class="beam" x="0" y="0" width="1200" height="60" fill="#3ddc84" opacity=".035"/>
+    <rect width="1200" height="440" fill="url(#scan)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="439" rx="18" fill="none" stroke="#1f2a31"/>
+</svg>
